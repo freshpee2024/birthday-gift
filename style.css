@@ -1,0 +1,89 @@
+body {
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    background: linear-gradient(#a2d2ff, pink);
+    color: #ffffff;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1.5px black;
+}
+
+#age {
+    background: #efb0c9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 15px 0 10px 0;
+}
+
+#date {
+    background: #efb0c9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 0;
+}
+
+#img {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #efb0c9;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.img2 {
+    width: 400px;
+    height: 400px;
+    background-image: url(gift-cover.jpg);
+    background-size: cover;
+    margin: 0 auto;
+    border: 6px solid white;
+    border-radius: 10px;
+}
+
+#happy:hover {
+    background-image: url(happy.gif);
+}
+
+#cool:hover {
+    background-image: url(cool.gif);
+}
+
+#pretty:hover {
+    background-image: url(pretty.gif);
+    background-size: contain;
+}
+
+#baddass:hover {
+    background-image: url(baddas.gif);
+}
+
+#cheers {
+    height: 200px;
+}
+
+#cheers:hover {
+    background-image: url(cheers.gif);
+    background-size: contain;
+}
+
+.feeling {
+    margin-bottom: 5px;
+}
+.direction {
+    margin-top: 0;
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
