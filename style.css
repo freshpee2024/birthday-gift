@@ -54,7 +54,7 @@ h1, h2, h3, h4, p {
     background-image: url(happy-birthday.gif);
  }
 }
-#happy.is-tapped {
+.gift.is-tapped #happy {
     background-image: url(happy-birthday.gif);
 }
 
@@ -64,7 +64,7 @@ h1, h2, h3, h4, p {
   }
 }
 
-#cool.is-tapped {
+.gift.is-tapped #cool {
     background-image: url(enjoy.gif);
 }
 
@@ -74,7 +74,7 @@ h1, h2, h3, h4, p {
     background-size: contain;
  }
 }
-#pretty.is-tapped {
+.gift.is-tapped #pretty {
     background-image: url(BADDASS.gif);
     background-size: contain;
 }
@@ -84,7 +84,7 @@ h1, h2, h3, h4, p {
     background-image: url(yeah-john-wick.gif);
  }
 }
-#baddass.is-tapped {
+.gift.is-tapped #baddass {
      background-image: url(yeah-john-wick.gif);
 }
 
@@ -98,7 +98,7 @@ h1, h2, h3, h4, p {
     background-size: contain;
  }
 }
-#cheers.is-tapped {
+.gift.is-tapped #cheers {
      background-image: url(cheers.gif);
     background-size: contain;
 }
