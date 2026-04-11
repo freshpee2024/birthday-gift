@@ -1,5 +1,14 @@
 const gift = document.getElementById('birthdayGift');
 
-gift.addEventListener('click', function() {
-  this.classList.toggle('is-tapped');
-});
+gift.forEach(singleBox => {
+  singleBox.addEventListener('click', function() {
+
+    gift.forEach(otherBox => {
+      if (otherBox !== this) {
+        otherBox.classList.remove('is-tapped');
+      }
+    });
+    
+    this.classList.toggle('is-tapped');
+  });
+});  
