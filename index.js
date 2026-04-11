@@ -1,4 +1,6 @@
-const allGifts = document.querySelectorAll('.gift');
+const container = document.getElementById('birthdayGift');
+
+const allGifts = container.querySelectorAll('.img2');
 
 allGifts.forEach(singleBox => {
   singleBox.addEventListener('click', function() {
