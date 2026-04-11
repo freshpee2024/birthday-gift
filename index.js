@@ -1,9 +1,9 @@
-const gift = document.getElementById('birthdayGift');
+const allGifts = document.querySelectorAll('.gift');
 
-gift.forEach(singleBox => {
+allGifts.forEach(singleBox => {
   singleBox.addEventListener('click', function() {
 
-    gift.forEach(otherBox => {
+    allGifts.forEach(otherBox => {
       if (otherBox !== this) {
         otherBox.classList.remove('is-tapped');
       }
