@@ -50,20 +50,20 @@ h1, h2, h3, h4, p {
 }
 
 #happy:hover {
-    background-image: url(happy.gif);
+    background-image: url(happy-birthday.gif);
 }
 
 #cool:hover {
-    background-image: url(cool.gif);
+    background-image: url(enjoy.gif);
 }
 
 #pretty:hover {
-    background-image: url(pretty.gif);
+    background-image: url(BADDASS.gif);
     background-size: contain;
 }
 
 #baddass:hover {
-    background-image: url(baddas.gif);
+    background-image: url(yeah-john-wick.gif);
 }
 
 #cheers {
