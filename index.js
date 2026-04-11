@@ -1,5 +1,7 @@
-const gift = document.getElementById('birthdayGift');
+const allGifts = document.querySelectorAll('.birthdayGift');
 
-gift.addEventListener('click', function() {
+allGift.forEach(item => { 
+  item.addEventListener('click', function() {
   this.classList.toggle('is-tapped');
+ });
 });
