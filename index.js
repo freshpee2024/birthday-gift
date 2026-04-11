@@ -2,8 +2,8 @@ const allGifts = document.getElementById('birthdayGift');
 
 allGift.forEach(gift => { 
   gift.addEventListener('click', function() {
-  if (item !== this) {
-    item.classList.remove('is-tapped');
+  if (gift !== this) {
+    gift.classList.remove('is-tapped');
  }
 });
 
