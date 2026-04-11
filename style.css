@@ -49,29 +49,57 @@ h1, h2, h3, h4, p {
     border-radius: 10px;
 }
 
+@media (hover: hover) {
 #happy:hover {
+    background-image: url(happy-birthday.gif);
+ }
+}
+#happy:active {
     background-image: url(happy-birthday.gif);
 }
 
+@media (hover: hover) {
 #cool:hover {
+    background-image: url(enjoy.gif);
+  }
+}
+
+#cool:active {
     background-image: url(enjoy.gif);
 }
 
+@media (hover: hover) {
 #pretty:hover {
+    background-image: url(BADDASS.gif);
+    background-size: contain;
+ }
+}
+#pretty:active {
     background-image: url(BADDASS.gif);
     background-size: contain;
 }
 
+@media (hover: hover) {
 #baddass:hover {
     background-image: url(yeah-john-wick.gif);
+ }
+}
+#baddass:active {
+     background-image: url(yeah-john-wick.gif);
 }
 
 #cheers {
     height: 200px;
 }
 
+@media (hover: hover) {
 #cheers:hover {
     background-image: url(cheers.gif);
+    background-size: contain;
+ }
+}
+#cheers:active {
+     background-image: url(cheers.gif);
     background-size: contain;
 }
 
